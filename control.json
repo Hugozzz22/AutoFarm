@@ -1,6 +1,6 @@
 {
- "cancelados": [],
- "planos": {
-  "UMIZ-NYBU-Q63A-HNM6": 0
- }
+ "cancelados": [
+  "UMIZ-NYBU-Q63A-HNM6"
+ ],
+ "planos": {}
 }
