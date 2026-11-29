@@ -6,5 +6,7 @@
  "planos": {
   "GA7G-RYNZ-56EN-P5JL": 1
  },
- "venc": {}
+ "venc": {
+  "GA7G-RYNZ-56EN-P5JL": "2027-01-01"
+ }
 }
