@@ -1,7 +1,7 @@
 {
- "cancelados": [],
- "planos": {
-  "ABCD-EFGH-IJKL-MNOP": 3
- },
+ "cancelados": [
+  "ABCD-EFGH-IJKL-MNOP"
+ ],
+ "planos": {},
  "venc": {}
 }
