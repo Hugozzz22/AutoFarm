@@ -1,4 +1,1 @@
-{
- "cancelados": [],
- "planos": {}
-}
+{"cancelados": ["ZZZZ-YYYY-XXXX-WWWW"], "planos": {"ZZZZ-YYYY-XXXX-WWWW": 3}}
