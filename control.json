@@ -1,1 +1,7 @@
-{"cancelados": [], "planos": {}, "venc": {}}
+{
+ "cancelados": [],
+ "planos": {
+  "GA7G-RYNZ-56EN-P5JL": 1
+ },
+ "venc": {}
+}
