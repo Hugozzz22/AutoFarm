@@ -1,12 +1,1 @@
-{
- "cancelados": [
-  "ZLHY-MHQD-CGME-G6KE",
-  "NQW2-T5IK-2OFA-RN3C"
- ],
- "planos": {
-  "GA7G-RYNZ-56EN-P5JL": 1
- },
- "venc": {
-  "GA7G-RYNZ-56EN-P5JL": "2027-01-01"
- }
-}
+{"cancelados": [], "planos": {}, "venc": {"UMIZ-NYBU-Q63A-HNM6": "2026-11-29"}}
