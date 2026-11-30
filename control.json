@@ -3,5 +3,7 @@
  "planos": {
   "ABCD-EFGH-IJKL-MNOP": 3
  },
- "venc": {}
+ "venc": {
+  "ABCD-EFGH-IJKL-MNOP": "2026-12-30"
+ }
 }
