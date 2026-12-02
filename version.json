@@ -1,6 +1,8 @@
 {
-  "version": "1.0.12",
-  "download": "https://github.com/Hugozzz22/AutoFarm/releases/latest/download/HugozzAutoJugar.exe",
-  "nota": "Reclamo automatico de recompensas y aviso de version nueva dentro de la app.",
-  "obrigatorio": false
+ "version": "1.0.13",
+ "download": "https://github.com/Hugozzz22/AutoFarm/releases/latest/download/HugozzAutoJugar.exe",
+ "nota": "Recompensas automaticas de vuelta, ajustes completos en espanol y aviso de version nueva dentro de la app.",
+ "obrigatorio": false,
+ "dados": "{\"sha256\": \"dacc1730c5a8629f3984006cddab9820a812a1da44473d38f8d3395252268987\", \"tamanho\": 84917095, \"url\": \"https://github.com/Hugozzz22/AutoFarm/releases/latest/download/HugozzAutoJugar.exe\", \"versao\": 100}",
+ "assinatura": "7418f3363c3f4a105bf83e815a644144ac9b1e6034a4cdcfae3ded13d30debb611f4dd453a645d4fde32177d4ca3679798f6750c3b5852ee8a1b819a8f86bd05"
 }
