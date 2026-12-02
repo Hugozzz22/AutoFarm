@@ -1,8 +1,8 @@
 {
- "version": "1.0.14",
+ "version": "1.0.15",
  "download": "https://github.com/Hugozzz22/AutoFarm/releases/latest/download/HugozzAutoJugar.exe",
- "nota": "Reclamo automatico de recompensas arreglado: ahora mueve el raton y pulsa OBTENER TODO sin depender de OpenCV. Ajustes completos en espanol.aviso de version nueva dentro de la app.",
+ "nota": "Detector nuevo: reconoce OBTENER TODO por color y letras, aprende la plantilla del boton y lo pulsa solo.aviso de version nueva dentro de la app.",
  "obrigatorio": false,
- "dados": "{\"sha256\": \"b646123d21801551460eb93c286d9ea49b7d837b5c16ea66fca8cb783001f44f\", \"tamanho\": 84916437, \"url\": \"https://github.com/Hugozzz22/AutoFarm/releases/latest/download/HugozzAutoJugar.exe\", \"versao\": 101}",
- "assinatura": "85aa0c240f8be5368f8e4a39a3098e3b537893f5ee344a0d9dfdbecd8c4a8643a82fd75bba5f931afd213e7d8ef491a7118ab1c2684014bbb49ebb35f07ae302"
+ "dados": "{\"sha256\": \"33d70adaf155b4d915b36d884d0ae06f980abe4b0183c5ace12075de94b5dff3\", \"tamanho\": 84918679, \"url\": \"https://github.com/Hugozzz22/AutoFarm/releases/latest/download/HugozzAutoJugar.exe\", \"versao\": 102}",
+ "assinatura": "a2110eb854f79d173d0844e8441d8b25ddaa8ea1d810c476c3d45b2dc5e36f933949e074c75938067cc63d6864ba73df761d4d5cf223f8e366a94dce6507b703"
 }
