@@ -1,8 +1,8 @@
 {
- "version": "1.0.15",
+ "version": "1.0.16",
  "download": "https://github.com/Hugozzz22/AutoFarm/releases/latest/download/HugozzAutoJugar.exe",
- "nota": "Detector nuevo: reconoce OBTENER TODO por color y letras, aprende la plantilla del boton y lo pulsa solo.aviso de version nueva dentro de la app.",
+ "nota": "Vuelta atras: el detector de recompensas vuelve a la version anterior, sin plantilla ni aprendizaje.aviso de version nueva dentro de la app.",
  "obrigatorio": false,
- "dados": "{\"sha256\": \"33d70adaf155b4d915b36d884d0ae06f980abe4b0183c5ace12075de94b5dff3\", \"tamanho\": 84918679, \"url\": \"https://github.com/Hugozzz22/AutoFarm/releases/latest/download/HugozzAutoJugar.exe\", \"versao\": 102}",
- "assinatura": "a2110eb854f79d173d0844e8441d8b25ddaa8ea1d810c476c3d45b2dc5e36f933949e074c75938067cc63d6864ba73df761d4d5cf223f8e366a94dce6507b703"
+ "dados": "{\"sha256\": \"7966cc620d3020fdd6099e9d72b6dac305109ef9128231109e50dbab63c69e1a\", \"tamanho\": 84916424, \"url\": \"https://github.com/Hugozzz22/AutoFarm/releases/latest/download/HugozzAutoJugar.exe\", \"versao\": 103}",
+ "assinatura": "ce64c05eedf9d899a2d9524bf8f90f180b5cc8dcd3547476fe2fef19a399dacce7c06977f6b41c35b632a03fe68eaf021dd92b42ffe528651a0bfe8156393805"
 }
